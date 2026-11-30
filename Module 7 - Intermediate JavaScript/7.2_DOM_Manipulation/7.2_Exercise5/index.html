@@ -3,10 +3,50 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- <link href="./css/styles.css" rel="stylesheet" /> -->
-    <link rel="icon" type="image/x-icon" href="/icons/favicon.ico" />
-    <script src="./js/app.js" defer></script>
-    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/modal.css" />
+    <title>JavaScript Module 7 — DOM Exercise</title>
   </head>
-  <body></body>
+  <body>
+    <main>
+      <div class="modal">
+        <div class="modal__content">
+          <button class="modal__close" aria-label="Close modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <h2 class="modal__title">Stay updated</h2>
+
+          <p class="modal__text">
+            Subscribe to our newsletter and get the latest updates directly to
+            your inbox.
+          </p>
+
+          <form class="modal__form">
+            <label for="email" class="modal__label">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="modal__input"
+              placeholder="Enter your email"
+            />
+            <button class="modal__button" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="open-modal">
+        <button class="open-modal__button">Open Modal</button>
+      </div>
+    </main>
+    <script src="./js/app.js"></script>
+  </body>
 </html>

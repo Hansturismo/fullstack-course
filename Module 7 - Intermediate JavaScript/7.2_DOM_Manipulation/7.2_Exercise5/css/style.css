@@ -1,0 +1,31 @@
+/* Fonts */
+@font-face {
+  font-family: Montserrat-Variable;
+  src: url("../assets/fonts/Montserrat-Variable.ttf");
+}
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul,
+ol {
+  list-style: none;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  font-family: Montserrat-Variable;
+  background: var(--bg-color-light);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: var(--font-size-lg);
+}
+.open-modal {
+  width: 300px;
+  height: 48px;
+  cursor: pointer;
+}

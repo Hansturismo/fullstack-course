@@ -1,0 +1,19 @@
+/* Variables */
+:root {
+  /* Colors */
+  --bg-color-dark: #181c14;
+  --bg-color-light: linear-gradient(to right, #e2e2e2, #c9d6ff);
+  /* Text */
+  --text-color-light: #fefefe;
+  /* Hover */
+  --hover-color: #fac898;
+  /* Font sizes */
+  --font-size-base: 1rem;
+  --font-size-md: 2rem;
+  --font-size-lg: 2.5rem;
+
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+}
