@@ -3,10 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- <link href="./css/styles.css" rel="stylesheet" /> -->
-    <link rel="icon" type="image/x-icon" href="/icons/favicon.ico" />
-    <script src="./js/app.js" defer></script>
-    <title>Document</title>
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/tabs.css" />
+    <title>JavaScript Module 7 — DOM Exercise</title>
   </head>
-  <body></body>
+  <body>
+    <main class="tabs">
+      <nav class="tabs__nav">
+        <button class="tabs__button tabs__button--active" data-tab="home">
+          Home
+        </button>
+        <button class="tabs__button" data-tab="about">About</button>
+        <button class="tabs__button" data-tab="contact">Contact</button>
+      </nav>
+
+      <section class="tabs__content tabs__content--active" data-content="home">
+        <h2>Welcome</h2>
+        <p>
+          Discover our latest products and offers. We bring you the best deals
+          every day.
+        </p>
+      </section>
+
+      <section class="tabs__content" data-content="about">
+        <h2>About Us</h2>
+        <p>
+          We are a team of passionate developers building modern web experiences
+          since 2010.
+        </p>
+      </section>
+
+      <section class="tabs__content" data-content="contact">
+        <h2>Contact Us</h2>
+        <p>
+          Have a question? Reach out to us at hello@example.com and we'll get
+          back to you shortly.
+        </p>
+      </section>
+    </main>
+    <script src="./js/app.js"></script>
+  </body>
 </html>
