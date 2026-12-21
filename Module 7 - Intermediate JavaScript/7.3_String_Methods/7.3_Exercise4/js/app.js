@@ -19,6 +19,7 @@ previewBtn.addEventListener("click", () => {
         document.querySelector("main").append(readMoreButton);
         readMoreButton.addEventListener("click", () => {
             outputArea.textContent = textInput.value;
+            readMoreButton.remove();
         });
     }
 });
