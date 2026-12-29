@@ -1,0 +1,87 @@
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.calculator__bill {
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-align: center;
+    color: #333;
+}
+
+.calculator__bill-amount {
+    color: #2d6a4f;
+}
+
+.calculator__tip-buttons {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+}
+
+.calculator__tip-btn {
+    flex: 1;
+    padding: 0.625rem;
+    border: 2px solid #ddd;
+    border-radius: 0.5rem;
+    background: #fff;
+    font-size: 1rem;
+    font-family: Montserrat-Variable, Arial, sans-serif;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #333;
+}
+
+.calculator__tip-btn:hover {
+    border-color: #2d6a4f;
+}
+
+.calculator__tip-btn--active {
+    background: #2d6a4f;
+    border-color: #2d6a4f;
+    color: #fff;
+}
+
+.calculator__tip-amount,
+.calculator__total {
+    font-size: 1rem;
+    color: #555;
+    text-align: center;
+}
+
+.calculator__tip-result,
+.calculator__total-result {
+    font-weight: 600;
+    color: #1a1a1a;
+}
