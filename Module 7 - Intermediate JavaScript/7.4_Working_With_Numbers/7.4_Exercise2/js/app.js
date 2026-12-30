@@ -10,6 +10,7 @@ function generateBill(min, max) {
 const bill = generateBill(200, 500);
 console.log(bill.toLocaleString("no-NO", { style: "currency", currency: "NOK" }));
 billAmount.textContent = bill.toLocaleString("no-NO", { style: "currency", currency: "NOK" });
+totalAmount.textContent = bill.toLocaleString("no-NO", { style: "currency", currency: "NOK" });
 
 tipButtons.forEach((button) => {
     button.addEventListener("click", () => {
