@@ -1,12 +1,48 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link href="./css/styles.css" rel="stylesheet" />
-        <link rel="icon" type="image/x-icon" href="/icons/favicon.ico" />
-        <script src="./js/app.js" defer></script>
-        <title>Document</title>
-    </head>
-    <body></body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="./js/app.js" defer></script>
+    <title>JavaScript Module 7 — Working with Numbers</title>
+  </head>
+  <body>
+    <main>
+      <div class="bmi-calculator">
+        <h2 class="bmi-calculator__title">BMI Calculator</h2>
+
+        <div class="bmi-calculator__inputs">
+          <div class="bmi-calculator__field">
+            <label for="bmi-weight" class="bmi-calculator__label"
+              >Weight (kg)</label
+            >
+            <input
+              type="number"
+              id="bmi-weight"
+              class="bmi-calculator__weight"
+            />
+          </div>
+
+          <div class="bmi-calculator__field">
+            <label for="bmi-height" class="bmi-calculator__label"
+              >Height (cm)</label
+            >
+            <input
+              type="number"
+              id="bmi-height"
+              class="bmi-calculator__height"
+            />
+          </div>
+        </div>
+
+        <button type="button" class="bmi-calculator__btn">Calculate</button>
+
+        <div class="bmi-calculator__result">
+          <p class="bmi-calculator__score"></p>
+          <p class="bmi-calculator__category"></p>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>
